@@ -8,7 +8,7 @@ I've always hated monthly purchases which is why I am not doing the same with iF
 ## FAQ
 
 **What perks does iFBR Turbo give you?**
-Great question! You can view all the perks with the /turbo command in the bot or, if you're lazy, I'll list them here too!
+Great question! You can view all the perks with the /turbo command in the bot or, if you're lazy, I'll list them here too! Please note: These perks are attached to each user, not each server.
 * iFBR Turbo Badge (Viewable with "/profile"). [COMING SOON]
 * Exclusive Turbo role in support server.
 * Remove the vote lock for any features and commands throughout the bot.
